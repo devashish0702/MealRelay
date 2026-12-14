@@ -1,0 +1,34 @@
+:root {
+  /* Canvases & Surfaces */
+  --bg-app: #f4f5ee;
+  --bg-surface: #fffefa;
+  --bg-subtle: #f0f2e8;
+  --bg-dot-canvas: #f7f8f2;
+
+  /* Borders & Dividers */
+  --border-subtle: #e4e8dc;
+  --border-strong: #cbd4c3;
+
+  /* Typography */
+  --text-primary: #1b3028;
+  --text-secondary: #506258;
+  --text-muted: #87948b;
+
+  /* MealRelay's food-rescue palette */
+  --accent-lime: #b7d76c;
+  --accent-lime-deep: #4f772d;
+  --accent-lime-soft: #edf4d9;
+
+  --accent-amber: #df8c4a;
+  --accent-amber-soft: #fbefdf;
+
+  --accent-blue: #287568;
+  --accent-blue-soft: #e5f1eb;
+
+  --accent-danger: #c84b43;
+  --accent-danger-soft: #fbe8e4;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px rgba(27, 48, 40, 0.05), 0 5px 18px rgba(27, 48, 40, 0.04);
+  --shadow-float: 0 18px 42px -14px rgba(27, 48, 40, 0.24);
+}
